@@ -16,11 +16,15 @@ flowchart TD
 
 ## 2. Tecnologias
 
-- **Frontend**: HTML5 + CSS3 + JavaScript (Vanilla) — sem frameworks ou bibliotecas externas
-- **Fonte Externa**: Google Fonts ("Great Vibes" para títulos, "Lato" para corpo)
-- **Inicialização**: Arquivo HTML único (`index.html`)
-- **Backend**: Nenhum (site 100% estático)
-- **Hospedagem**: GitHub Pages ou qualquer servidor estático
+* **Frontend**: HTML5 + CSS3 + JavaScript (Vanilla) — sem frameworks ou bibliotecas externas
+
+* **Fonte Externa**: Google Fonts ("Great Vibes" para títulos, "Lato" para corpo)
+
+* **Inicialização**: Arquivo HTML único (`index.html`)
+
+* **Backend**: Nenhum (site 100% estático)
+
+* **Hospedagem**: GitHub Pages ou qualquer servidor estático
 
 ## 3. Estrutura de Arquivos
 
@@ -34,8 +38,9 @@ flowchart TD
 
 ## 4. APIs e Serviços Externos
 
-- **Google Fonts**: carregamento das fontes "Great Vibes" e "Lato"
-- **Nenhuma outra API externa** será utilizada
+* **Google Fonts**: carregamento das fontes "Great Vibes" e "Lato"
+
+* **Nenhuma outra API externa** será utilizada
 
 ## 5. Estrutura do HTML (index.html)
 
@@ -59,3 +64,4 @@ flowchart TD
 </body>
 </html>
 ```
+
